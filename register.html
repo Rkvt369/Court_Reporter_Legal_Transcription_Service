@@ -19,7 +19,7 @@
             min-height: 100vh;
             flex-direction: column;
             background-image: radial-gradient(circle at top right, rgba(30, 94, 255, 0.1), transparent 40%),
-                radial-gradient(circle at bottom left, rgba(0, 168, 150, 0.1), transparent 40%);
+                radial-gradient(circle at bottom left, rgba(10, 68, 202, 0.1), transparent 40%);
             padding: 40px 0;
             box-sizing: border-box;
             position: relative;
@@ -49,7 +49,7 @@
 
 <body class="auth-page" dir="ltr">
     <script>
-        (function() {
+        (function () {
             const savedDir = localStorage.getItem('site-dir') || 'ltr';
             document.body.setAttribute('dir', savedDir);
             const savedTheme = localStorage.getItem('site-theme') || 'light';
@@ -75,7 +75,9 @@
                     <i class="fa-solid fa-scale-balanced" style="color: var(--accent-primary); margin-right: 8px;"></i>
                     <span style="color: var(--text-primary); font-weight: 600;">LexisTranscripts</span>
                 </a>
-
+                <h2 style="color: var(--text-primary); font-size: 24px; font-weight: 700; margin-bottom: 8px;">Create Account</h2>
+                <p style="color: var(--text-secondary); font-size: 15px; margin-bottom: 0;">Join us! Create your firm
+                    account to get started.</p>
             </div>
 
             <form>
