@@ -1407,7 +1407,46 @@ body.premium-home {
   }
 }
 
-/* 7. About Page Stats Stacking (max-width: 768px) */
+/* 7. CTA Band Styling */
+.cta-band {
+    background: linear-gradient(100deg, #0A0D12 0%, #0d1824 60%, #0A0D12 100%);
+    border-radius: 16px;
+    padding: 70px 60px;
+    border: 1px solid rgba(30, 94, 255, 0.2);
+    position: relative;
+    overflow: hidden;
+    box-shadow: 0 24px 50px rgba(0, 0, 0, 0.3);
+}
+
+.cta-band::before {
+    content: '';
+    position: absolute;
+    top: -80px;
+    right: -80px;
+    width: 300px;
+    height: 300px;
+    background: radial-gradient(circle, rgba(30, 94, 255, 0.12) 0%, transparent 70%);
+    pointer-events: none;
+}
+
+.cta-band::after {
+    content: '';
+    position: absolute;
+    bottom: -80px;
+    left: -80px;
+    width: 300px;
+    height: 300px;
+    background: radial-gradient(circle, rgba(10, 68, 202, 0.08) 0%, transparent 70%);
+    pointer-events: none;
+}
+
+@media(max-width:768px) {
+    .cta-band {
+        padding: 40px 24px;
+    }
+}
+
+/* 8. About Page Stats Stacking (max-width: 768px) */
 @media (max-width: 768px) {
   .about-stats {
     flex-direction: column !important;
